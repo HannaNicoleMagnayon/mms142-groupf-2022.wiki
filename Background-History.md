@@ -4,6 +4,6 @@ Written by:Dasha
 
 With the slow but steady progression of Bitcoin’s success, many other companies have gone on to create their own cryptocurrencies with varying features and characteristics to distinguish themselves from competitors. Some of the most well-known cryptocurrencies alongside Bitcoin are Ethereum, Litecoin, and Monero.
 
-### Reference: 
+Reference:
 IndustryTrends. (2022, July 29). History of Cryptocurrencies (How everything started). Analytics Insight. https://www.analyticsinsight.net/history-of-cryptocurrencies-how-everything-started/
 
