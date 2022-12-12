@@ -1,13 +1,13 @@
-**# Advantages:**
+# Advantages:
 
 
 
-**# On the other side: Disadvantages**
+# On the other side: Disadvantages
 written by: Xander
 
 Cryptocurrency continually grows overtime as many people indulge in the event of exchange without authorities control and supervision. It provides a person-to-person interaction directly as well as unrestrained monitoring and regulation of transaction records. Cryptocurrency, a digitized monetary system, marked its spot as a disruptive technology due to the impact it dealt to the existing traditional system. But how was its presence marked as a disruptive technology?
 
-**## Blockchain Technology**
+## **Blockchain Technology**
 Traditional financial transaction system is conducted in the form of a three-way stage. There is a connection between the sender and receiver but with the management of a third-party like banks or authorities. Blockchain technology, on the other hand, opens up opportunities for individuals to generate huge sums of money with accountability to one’s transaction records. Furthermore, as blockchain technology became multi-faceted, it provides support in streamlining other processes such as car leasing, contract execution via cloud-computing, and could be companies substitute for employee wages.
 
 ## **Crypto Jobs**
