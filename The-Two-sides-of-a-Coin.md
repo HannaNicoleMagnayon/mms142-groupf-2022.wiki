@@ -1,8 +1,8 @@
-# # Advantages:
+**# Advantages:**
 
 
 
-# ## # On the other side: Disadvantages
+**# On the other side: Disadvantages**
 written by: Xander
 
 Cryptocurrency continually grows overtime as many people indulge in the event of exchange without authorities control and supervision. It provides a person-to-person interaction directly as well as unrestrained monitoring and regulation of transaction records. Cryptocurrency, a digitized monetary system, marked its spot as a disruptive technology due to the impact it dealt to the existing traditional system. But how was its presence marked as a disruptive technology?
