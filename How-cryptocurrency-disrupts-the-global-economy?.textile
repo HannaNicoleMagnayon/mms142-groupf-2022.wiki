@@ -1,0 +1,8 @@
+Written by: Sean Llavore
+
+When a person or entity conducts a transaction with another person or entity who is in another country, one way to send the transaction is through banks. Often, these banks require the identities and verifications from the two parties, as well as charge a fee for their services. Cryptocurrencies, however, completely bypass banks making them decentralized, with the transaction only having two parties involved: the sender and the receiver, along with a smaller service fee. This accessibility and ease of use is one cryptocurrencies appealing qualities, with users only needing internet access and to create an account for trading.
+
+Another quality that makes cryptocurrencies a disruptive innovation is their ability to resist inflation. This is possible because the supply of cryptocurrencies - specifically Bitcoin - is limited and controlled. Alongside this, the price cannot be adjusted due to it being decentralized.
+
+With the increasing popularity of cryptocurrencies, some countries have allowed the use of bitcoin within their borders; Germany, for example, has viewed them as a form of payment and not as assets. Some countries have gone farther in their involvement in cryptocurrencies. El Salvador has made Bitcoin legal tender making it an official currency in the country. Venezuela and the Marshall Islands have even created their own cryptocurrencies. On the other hand, banks and other financial institutions are trying to regulate and control them, wary of their volatility and their use in illicit activities.
+

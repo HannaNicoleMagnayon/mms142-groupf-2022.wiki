@@ -1,1 +1,0 @@
-Written by: Sean Llavore
