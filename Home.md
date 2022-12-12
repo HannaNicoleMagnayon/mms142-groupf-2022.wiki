@@ -1,7 +1,7 @@
-**# What is Cryptocurrency**
+# **# What is Cryptocurrency**
 
-Definition 
-
+# Definition 
+Written by Dasha
 
 Though thousands of different cryptocurrencies have been launched in recent years, they are generally divided into two categories: coins and tokens. When viewed as cryptocurrency units, these two are comparable, but they still have a noticeable technical difference. According to Hicks (2022), crypto coins are native to their blockchains and primarily function as payment cryptocurrencies with different valuations. Crypto tokens, on the other hand, are created blockchains that already exist and can represent an asset or utility or provide the holder a specific service or access to an application. Crypto tokens, as opposed to crypto coins, do not require their own blockchain and can coexist as a component of another network’s ecosystem. 
 
