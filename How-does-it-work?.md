@@ -1,1 +1,18 @@
-Written by:
+Written by: John Cyrel Leonero
+
+Cryptocurrency, also known as a digital currency or virtual currency - a digital asset. Which uses cryptography to secure transactions and control the creation of new units of a particular cryptocurrency. These transactions are verified by network nodes before they are allowed to be confirmed as valid by the rest of the network. The most popular cryptocurrency is Bitcoin, which was released in 2009. It is decentralized, relying on a network of computers rather than a single administrator or central bank. Cryptocurrencies can be used to move money around the globe quickly and securely, at very low cost. Transactions are carried out between peers, rather than via a central authority such as a bank or government. The network transaction fees depend on the nature of the transaction and how sophisticated it is; it makes use of messaging services like email, XMPP/Jabber and IRC to send any cryptocurrency, just like email to send an SMS message you can get much cheaper than with letters.
+Advantages of cryptocurrency include: Security. Instant transactions mean that there is no waiting period or lag time, you can make a transaction almost immediately after sending your request. Low costs; due to the absence of any third party in the process, you do not need to pay any bank intermediaries and therefore can significantly reduce your costs. No human error. Cryptocurrencies are hard to forge and manipulate, making it difficult for others to copy them without having an edge over the original (such as malware).
+There are also disadvantages to using cryptocurrency. Cryptocurrency is complex and risky, so users should be aware of the risks prior to investing or transacting with this type of payment. Additionally, cryptocurrency transactions are irreversible, which means that if an online exchange is hacked or has a security breach, the money can't be recovered. Users also need to be concerned about how they maintain their cryptocurrency investments as they grow, when they may change in value.
+But cryptocurrency can be difficult to understand, unwieldy and expensive. In addition, it is not widely accepted as a form of payment at many shops. At the same time crypto-currency exchanges are being robbed, ICOs getting hacked and now bitcoin is getting slower. Speculators have been buying the virtual currencies and selling them at high prices, which has led to a bubble of sorts. One major issue that involves crypto was the recent collapse of FTX, also one of major types of crypto in the market.
+Other major types of cryptocurrency other than bitcoins are; Altcoins, Tokens, Ethereum, Ripple, Litecoin, FTX and more
+References:
+Britannica Money. (2022, September 20). https://www.britannica.com/money/what-is-cryptocurrency
+
+What is Cryptography? Definition, Importance, Types. (n.d.). Fortinet. https://www.fortinet.com/resources/cyberglossary/what-is-cryptography
+
+M., L. (2021, October 21). Understanding the Different Types of Cryptocurrency. BitDegree.org Crypto Exchanges. https://www.bitdegree.org/crypto/tutorials/types-of-cryptocurrency
+
+FTX’s collapse prompted the largest-ever outflow of bitcoin from crypto exchanges, with investors pulling $1.5 billion last month. (n.d.). MSN. https://www.msn.com/en-us/money/markets/ftxs-collapse-prompted-the-largest-ever-outflow-of-bitcoin-from-crypto-exchanges-with-investors-pulling-2415-billion-last-month/ar-AA15bHuN
+
+Madhok, D. (2022, November 14). Crypto crisis continues. Here’s the latest on the FTX collapse. CNN. https://edition.cnn.com/2022/11/14/business/ftx-crypto-collapse-updates-hnk-intl/index.html
+
