@@ -6,6 +6,8 @@ Written by Hanna Magnayon, proofread by Chrisha Manahan
 Cryptocurrency, popularly referred to as crypto, is any form of currency that exists digitally or virtually and uses cryptography, a system that discreets all information through coding, to secure transactions. Instead of physical money, cryptocurrencies are digital payment systems, or most of the time “digital tokens,” that do not require verification from banks and are purely digital entries to an online database describing specific transactions. Because of its decentralized nature, transactions are carried out between peers, instead of conventional means like banks and/or state-owned institutions.
 
 # 2 Types of Cryptocurrencies
+Written by Dasha Lariosa, proofread by Chrisha Manahan 
+
 Even though there are thousands of different cryptocurrencies that have been launched in recent years, they are generally divided into two categories: coins and tokens. When viewed as cryptocurrency units, these two are comparable, but they still have a noticeable technical difference. 
 
 ## Coins
