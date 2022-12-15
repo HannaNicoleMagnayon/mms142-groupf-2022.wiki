@@ -16,7 +16,7 @@ FTX’s collapse prompted the largest-ever outflow of bitcoin from crypto exchan
 
 Madhok, D. (2022, November 14). Crypto crisis continues. Here’s the latest on the FTX collapse. CNN. https://edition.cnn.com/2022/11/14/business/ftx-crypto-collapse-updates-hnk-intl/index.html
 
-==edited version==
+### edited version
 Cryptocurrency received its name because it uses encryption for its transactions which entailed advanced coding in storing and transmitting cryptocurrency data between wallets and public ledgers. The end goal is to provide security and safety (Kaspersky, 2022).
 
 The system works by its starting point: a new transaction. This transaction, which contains its recorded database, is represented as a block and is reviewed by authorized users through point-to-point network nodes. These nodes verifies the transaction before it is allowed to be confirmed as valid by the rest of the network. When the transaction is confirmed, this block is then combined and chained with other existing databases that are distributed to the same nodes known as the Blockchain, whose purpose is to collect and store this newly-inserted block’s information electronically in a digital format and secure its transparency (Hayes, 2022). From there, the transaction is now processing its completion. The network transaction fees depend on the type of the transaction and how sophisticated it is; it makes use of messaging services like email, XMPP/Jabber, and IRC to send any cryptocurrency, just like an email to send an SMS message you can get much cheaper than with letters.
